@@ -103,7 +103,9 @@ Software Engineer with **4+ years of experience** specializing in high-concurren
     </td>
   </tr>
   <tr>
-    <td width="130" align="center"></td>
+    <td width="130" align="center">
+      <img src="public/Anna_university_logo.jpeg" width="90" alt="WPI" />
+    </td>
     <td>
       <strong>Anna University</strong><br/>
       B.E. Information Technology &nbsp;·&nbsp; Aug 2015 – May 2019
